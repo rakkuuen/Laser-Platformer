@@ -1,0 +1,54 @@
+# Unity generated folders (rebuilt when the project opens)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Build/ is tracked on purpose so the game can be played without Unity.
+# Uncomment to leave builds out of the repo:
+# /[Bb]uild/
+# /[Bb]uilds/
+
+# Keep .meta files for every tracked asset
+!/[Aa]ssets/**/*.meta
+
+# Auto-generated IDE and solution files
+.vs/
+.vscode/
+.idea/
+.consulo/
+ExportedObj/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Build by-products
+*_BurstDebugInformation_DoNotShip/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+
+# Crash reports and OS clutter
+sysinfo.txt
+Thumbs.db
+Desktop.ini
+.DS_Store
